@@ -1,0 +1,26 @@
+# Keil build outputs
+Objects/
+Listings/
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+*.crf
+*.d
+*.o
+*.obj
+*.dep
+
+# Keil user/session files
+*.uvguix.*
+*.uvgui.*
+*.uvopt
+*.uvgui
+
+# Temporary files
+*.bak
+*.tmp
+*.zip
+*.rar
+Thumbs.db
